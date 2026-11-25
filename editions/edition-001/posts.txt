@@ -1,0 +1,110 @@
+Crypto Mining Profitability — Daily Intelligence
+
+Edition 1 · Tue Nov 25, 2026
+
+What truly pays today, after every cost.
+Derived from live reads this afternoon.
+
+One rule here: gross is never called profit.
+===
+The weather for $BTC
+
+Hashprice: about $28 per PH per day.
+Difficulty jumps about 9% tomorrow, Nov 26–27.
+At a flat $BTC price, hashprice falls to about $25.
+
+Bitcoin mining gets harder this week, not easier.
+===
+Today's winner: $XMR
+
+The Antminer X9 nets about $22.90 a day after power and wear, at 10-cent power.
+It earns $0.39 for each kWh — the best on the board.
+
+One catch: it has not shipped. Every offer is a pre-order.
+===
+Number two: $ZEC
+
+The Antminer Z15 Pro nets about $10.50 a day after power and wear.
+Street price decides everything: at $4,900 it pays back in about 11 months.
+At $9,700, closer to 2 years.
+
+$ZEC sells easily. The book is deep.
+===
+Number three: a card many already own
+
+An RTX 4090 mining $PRL nets about $4.60 a day at 10-cent power.
+Per kWh it is the best on the board: $0.70.
+
+Buying the card used, about $2,700, stretches payback past 18 months.
+===
+The small print
+
+A desktop chip mining $XMR adds about $0.30 a day. Small, real, free to start.
+
+$XEL tops some CPU charts, but its whole buy book is about $432.
+A day's coins cannot be sold at the quoted price.
+It stays off the board.
+===
+The electricity ladder
+
+The X9, per day, after power:
+2 cents → $32.40
+5 cents → $30.70
+10 cents → $27.80
+15 cents → $24.90
+20 cents → $22.00
+
+The average US home pays 18.2 cents.
+At home prices, most machines lose.
+===
+Renting out
+
+Selling hashrate pays about the same as mining $BTC yourself today. No real premium.
+
+A listed GPU is not income until it rents.
+Hosts with a verified RTX 4090 report about $6 a day in real earnings.
+===
+Inefficiency of the day
+
+$PRL shows about $32M of daily volume.
+The real book depth near the price is only tens of thousands.
+
+One card sells fine.
+A farm would move the price against itself.
+
+Volume is not depth.
+===
+Merged mining, honestly
+
+A Scrypt machine earns about $6.30 a day — and about 80% of it is $DOGE.
+It is a Dogecoin machine with a $LTC side stream.
+
+At 10-cent power it still loses about a dollar a day.
+===
+Emerging, with care
+
+$PRL pays best on GPUs, and its network keeps growing — near 99 EH/s today.
+Rewards per card thin out week by week.
+
+Quantus pays on paper, but selling costs 1–2% and small deposits can be lost.
+FPGA: nothing covers its power.
+===
+The week ahead
+
+$BTC: difficulty up about 9% in a day or two.
+$ZEC: network power up about 10% in a week. Margins thin.
+$XMR: a steady 0.6 coins per block, forever. The calmest income here.
+$PRL: the window narrows as cards pile in.
+===
+The verdict
+
+Mine: $XMR and $ZEC, where power is kind.
+Own a GPU? Mine $PRL or rent the card out. Both land near $5–6 a day.
+Do not buy: $BTC machines at 10-cent power.
+Do not buy hashrate at market prices.
+===
+How this is made
+
+Every figure was read live today and derived by hand: revenue, power, pool fees, wear, and the price a seller can truly get.
+
+Tomorrow, Edition 2 grades today's calls before making new ones.

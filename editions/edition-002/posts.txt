@@ -1,0 +1,211 @@
+Crypto Mining Profitability — Daily Intelligence
+
+Edition 2 · Thu Nov 26, 2026
+
+What truly pays today, after every cost.
+Derived from live reads this morning.
+
+One rule here: gross is never called profit.
+===
+The weather for $BTC
+
+Hashprice: about $28 per PH per day.
+$BTC sits near $60,700, up about 3% today.
+
+Tonight, difficulty jumps about 9.5%.
+That rise takes back most of the Nov 14 cut.
+===
+Grading yesterday
+
+Edition 1 called the difficulty jump: about 9%, Nov 26–27.
+The live estimate is 9.5%, landing tonight. That call stands.
+
+The $25 hashprice call needs the flat price it assumed.
+$BTC rose, so $26–$27 is the honest landing zone now.
+===
+Today's winner: $XMR
+
+The Antminer X9 nets about $25.70 a day after power and wear, at 10-cent power.
+It earns $0.44 for each kWh — the best on the board.
+
+Still pre-order only. No shipping proof yet.
+===
+Number two: $ZEC
+
+The Antminer Z15 Pro nets about $11.90 a day after power and wear.
+At the $4,900 street price, payback is about 10 months of operating profit.
+
+$ZEC still sells easily. The book stays deep.
+===
+Number three: a card many already own
+
+An RTX 4090 mining $PRL nets about $5.05 a day at 10-cent power.
+Per kWh it leads the board: $0.77.
+
+Bought used at about $2,700, wear drops that to about $1.35 a day.
+===
+The electricity ladder
+
+The X9, per day, after power:
+2 cents → $35.30
+5 cents → $33.50
+10 cents → $30.60
+15 cents → $27.60
+20 cents → $24.70
+
+The average US home pays about 18 cents.
+At home prices, most machines lose.
+===
+$BTC machines, honestly
+
+A top $BTC machine still loses about $1.15 a day at 10-cent power.
+Its break-even sits near 8.6 cents.
+
+People run them anyway: the hardware is already bought,
+power at big sites runs near 4.5 cents, and some earn credits for switching off at peaks.
+===
+Renting out
+
+Selling hashrate pays about the same as mining $BTC yourself. No premium today.
+
+A listed GPU is not income until it rents.
+Verified RTX 4090 hosts report about $6 a day in real earnings — a touch above mining $PRL.
+===
+Inefficiency of the day
+
+Difficulty rises about 9.5% tonight, and fees are only about 0.5% of the block reward.
+
+There is no fee cushion.
+A fleet at 5-cent power sees its margin per PH fall from about $4 to under $2.
+===
+Emerging, with care
+
+$PRL pays best on GPUs, and its network is near 102 EH/s, up from 99 yesterday.
+More cards, thinner slices.
+
+Quantus still pays on paper, with 1–2% selling costs.
+FPGA: nothing verified covers its power today.
+===
+The outlook
+
+24 hours: difficulty lands, hashprice near $26–$27.
+7 days: $ZEC and $PRL network growth thins margins.
+30 days: the forward market prices hashprice near $27 — a market price, not a promise.
+90 days: efficient fleets gain share.
+===
+The verdict
+
+Mine: $XMR and $ZEC, where power is kind.
+Own a GPU? Mine $PRL or rent the card out — both near $5–6 a day.
+Do not buy: $BTC machines at 10-cent power.
+Do not buy hashrate at market prices.
+===
+How this is made
+
+Every figure was read live today and derived by hand: revenue, power, pool fees, wear, and the price a seller can truly get.
+
+A quiet news day beyond the difficulty jump — said plainly, not padded.
+
+Tomorrow, Edition 3 grades today's calls.
+
+=== BLUESKY VERSION (fresh wording, @1of1research.bsky.social) ===
+
+Crypto Mining Profitability — Daily Intelligence
+
+Edition 2 · Thu Nov 26, 2026
+
+A plain read on what mining truly pays, after power, fees, and wear.
+All figures derived from this morning's live reads.
+===
+$BTC sets the weather
+
+Hashprice is near $28 per PH per day, and $BTC trades around $60,700 after a 3% rise.
+
+Tonight brings a difficulty rise of about 9.5%, undoing most of the relief from Nov 14.
+===
+Yesterday, checked
+
+We said difficulty would climb about 9% on Nov 26–27. It lands tonight at about 9.5%. Good call.
+
+We also pointed to hashprice near $25 after the change. With $BTC higher today, $26–$27 fits the math better.
+===
+First place again: $XMR
+
+An Antminer X9 clears about $25.70 daily once power and wear are counted, at 10-cent power.
+That is $0.44 per kWh, top of today's board.
+
+The catch has not moved: pre-orders only, nothing shipping yet.
+===
+Second place: $ZEC
+
+An Antminer Z15 Pro clears about $11.90 a day on the same full costing.
+At a $4,900 street price, operating profit repays it in roughly 10 months.
+
+Selling $ZEC remains easy — depth is strong.
+===
+Third place: the card on many desks
+
+Mining $PRL, an RTX 4090 clears about $5.05 a day at 10-cent power, and leads per kWh at $0.77.
+
+If you buy that card used near $2,700, wear brings the full-cost figure to about $1.35 a day.
+===
+Power decides
+
+X9 daily result after power:
+2c → $35.30
+5c → $33.50
+10c → $30.60
+15c → $27.60
+20c → $24.70
+
+US homes average near 18c, where most rigs finish under water.
+===
+Why $BTC rigs keep running
+
+A leading $BTC machine loses about $1.15 a day at 10-cent power, breaking even near 8.6c.
+
+Owners keep going because the machine is already paid for, big-site power sits near 4.5c, and peak switch-off credits help.
+===
+Rentals and hashrate
+
+Hashrate for sale fetches roughly what mining $BTC yourself pays. No extra premium today.
+
+For GPUs, a listing is not earnings. Verified 4090 hosts report near $6 a day — slightly ahead of mining $PRL.
+===
+Today's inefficiency
+
+Tonight's 9.5% difficulty rise meets fees of only about 0.5% of each block's reward.
+
+Nothing cushions it. At 5-cent power, margin per PH drops from about $4 to below $2.
+===
+Newer corners, carefully
+
+$PRL still leads GPU pay, while its network nears 102 EH/s, up from 99. A bigger network means smaller slices.
+
+Quantus pays on paper, minus 1–2% to sell.
+FPGA: no verified entry covers its power.
+===
+Looking ahead
+
+Day ahead: difficulty lands, hashprice near $26–$27.
+Week ahead: $ZEC and $PRL growth trims margins.
+Month ahead: forwards price hashprice near $27 — a traded price, not a promise.
+Season ahead: efficient fleets take share.
+===
+The bottom line
+
+Mine $XMR and $ZEC where power treats you well.
+GPU at home? $PRL mining or renting out both land near $5–6 a day.
+Skip $BTC machines at 10-cent power, and skip buying hashrate at market.
+===
+About this series
+
+Each figure here was read live today, then worked through by hand — revenue, power, pool fees, wear, real selling depth.
+
+News was quiet today apart from the difficulty rise, said plainly rather than padded.
+
+Edition 3 arrives tomorrow and grades these calls first.
+
+LIVE LINKS — Edition 2 (posted Thu Nov 26, 2026)
+X: https://x.com/xmoneyme/status/2125966547541774562
+Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n37x2pfn3s2o

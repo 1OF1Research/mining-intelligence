@@ -23,21 +23,22 @@ The live estimate is 9.5%, landing tonight. That call stands.
 The $25 hashprice call needs the flat price it assumed.
 $BTC rose, so $26–$27 is the honest landing zone now.
 ===
-Today's winner: $XMR
+A correction, plainly
 
-The Antminer X9 nets about $25.70 a day after power and wear, at 10-cent power.
-It earns $0.44 for each kWh — the best on the board.
+This morning's Edition 2 put the Antminer X9 first, on announced figures. We checked deeper today.
 
-Still pre-order only. No shipping proof yet.
+Bitmain cancelled the X9 in May 2026 — deposits refunded, no unit ever shipped.
+
+It comes off the board.
 ===
-Number two: $ZEC
+Today's winner: $ZEC
 
 The Antminer Z15 Pro nets about $11.90 a day after power and wear.
 At the $4,900 street price, payback is about 10 months of operating profit.
 
 $ZEC still sells easily. The book stays deep.
 ===
-Number three: a card many already own
+Number two: a card many already own
 
 An RTX 4090 mining $PRL nets about $5.05 a day at 10-cent power.
 Per kWh it leads the board: $0.77.
@@ -46,15 +47,15 @@ Bought used at about $2,700, wear drops that to about $1.35 a day.
 ===
 The electricity ladder
 
-The X9, per day, after power:
-2 cents → $35.30
-5 cents → $33.50
-10 cents → $30.60
-15 cents → $27.60
-20 cents → $24.70
+The Z15 Pro, per day, after power:
+2 cents → $21.65
+5 cents → $19.70
+10 cents → $16.40
+15 cents → $13.15
+20 cents → $9.85
 
 The average US home pays about 18 cents.
-At home prices, most machines lose.
+Power price decides more than the machine does.
 ===
 $BTC machines, honestly
 
@@ -86,6 +87,14 @@ More cards, thinner slices.
 Quantus still pays on paper, with 1–2% selling costs.
 FPGA: nothing verified covers its power today.
 ===
+Wildcard: $KALE on Stellar
+
+A token mined with no rigs. $KALE is farmed in a loop: plant a stake, work a proof-of-work hash, harvest your share.
+
+Every working farmer gets paid — teamwork, not winner-takes-all.
+
+Free to start, in a web app. Small money; the mechanism is the joy.
+===
 The outlook
 
 24 hours: difficulty lands, hashprice near $26–$27.
@@ -95,16 +104,17 @@ The outlook
 ===
 The verdict
 
-Mine: $XMR and $ZEC, where power is kind.
+Mine: $ZEC, where power is kind.
+$XMR belongs to CPUs — its ASIC was cancelled before it shipped.
 Own a GPU? Mine $PRL or rent the card out — both near $5–6 a day.
 Do not buy: $BTC machines at 10-cent power.
 Do not buy hashrate at market prices.
 ===
 How this is made
 
-Every figure was read live today and derived by hand: revenue, power, pool fees, wear, and the price a seller can truly get.
+Every figure was read live today and derived by hand: revenue, power, pool fees, wear, and the price a seller can get.
 
-A quiet news day beyond the difficulty jump — said plainly, not padded.
+The day's real news was a cancelled machine atop the boards — checked, and corrected above.
 
 Tomorrow, Edition 3 grades today's calls.
 
@@ -129,21 +139,22 @@ We said difficulty would climb about 9% on Nov 26–27. It lands tonight at abou
 
 We also pointed to hashprice near $25 after the change. With $BTC higher today, $26–$27 fits the math better.
 ===
-First place again: $XMR
+A correction, in the open
 
-An Antminer X9 clears about $25.70 daily once power and wear are counted, at 10-cent power.
-That is $0.44 per kWh, top of today's board.
+This morning's edition led with the Antminer X9, on announced figures. Deeper checks today found the fuller story.
 
-The catch has not moved: pre-orders only, nothing shipping yet.
+Bitmain cancelled the X9 in May 2026. Deposits went back, and not one unit shipped.
+
+It leaves the board. Paper profit is not profit.
 ===
-Second place: $ZEC
+First place: $ZEC
 
 An Antminer Z15 Pro clears about $11.90 a day on the same full costing.
 At a $4,900 street price, operating profit repays it in roughly 10 months.
 
 Selling $ZEC remains easy — depth is strong.
 ===
-Third place: the card on many desks
+Second place: the card on many desks
 
 Mining $PRL, an RTX 4090 clears about $5.05 a day at 10-cent power, and leads per kWh at $0.77.
 
@@ -151,14 +162,14 @@ If you buy that card used near $2,700, wear brings the full-cost figure to about
 ===
 Power decides
 
-X9 daily result after power:
-2c → $35.30
-5c → $33.50
-10c → $30.60
-15c → $27.60
-20c → $24.70
+Z15 Pro daily result after power:
+2c → $21.65
+5c → $19.70
+10c → $16.40
+15c → $13.15
+20c → $9.85
 
-US homes average near 18c, where most rigs finish under water.
+US homes average near 18c. The power price matters more than the machine.
 ===
 Why $BTC rigs keep running
 
@@ -185,6 +196,14 @@ $PRL still leads GPU pay, while its network nears 102 EH/s, up from 99. A bigger
 Quantus pays on paper, minus 1–2% to sell.
 FPGA: no verified entry covers its power.
 ===
+Wildcard: $KALE on Stellar
+
+No rigs, no farms — this one is mined in a browser. $KALE exists only by farming: plant a stake, work a proof-of-work hash, harvest.
+
+Each block pays everyone who worked it, by stake and hash.
+
+Free to start. The money is modest; the design is the delight.
+===
 Looking ahead
 
 Day ahead: difficulty lands, hashprice near $26–$27.
@@ -194,18 +213,19 @@ Season ahead: efficient fleets take share.
 ===
 The bottom line
 
-Mine $XMR and $ZEC where power treats you well.
+Mine $ZEC where power treats you well.
+$XMR is CPU country — its ASIC never shipped.
 GPU at home? $PRL mining or renting out both land near $5–6 a day.
 Skip $BTC machines at 10-cent power, and skip buying hashrate at market.
 ===
 About this series
 
-Each figure here was read live today, then worked through by hand — revenue, power, pool fees, wear, real selling depth.
+Each figure was read live today and worked by hand — revenue, power, pool fees, wear, real selling depth.
 
-News was quiet today apart from the difficulty rise, said plainly rather than padded.
+Today's edition was rebuilt after a deeper check. The correction sits at post 4.
 
 Edition 3 arrives tomorrow and grades these calls first.
 
-LIVE LINKS — Edition 2 (posted Thu Nov 26, 2026)
-X: https://x.com/xmoneyme/status/2125966547541774562
-Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n37x2pfn3s2o
+LIVE LINKS — Edition 2, rebuilt and reposted Thu Nov 26, 2026 (the morning's first posting was removed the same day after a deeper research round corrected the Antminer X9 line; this is the live version)
+X: https://x.com/xmoneyme/status/2125990317782446540
+Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3a3hwvd4223

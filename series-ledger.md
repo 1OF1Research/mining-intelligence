@@ -57,3 +57,9 @@ Corrected calls (these are what Edition 3 grades):
 - Verdict: mine $ZEC where power is kind; $XMR belongs to CPUs; GPU owners mine $PRL or rent the card out; do not buy $BTC machines at 10-cent power or hashrate at market prices.
 - Wildcard of the day: $KALE on Stellar — proof-of-teamwork farming (plant, work, harvest), free to start in the web app; the money is small, the mechanism is the story. The wildcard slot is now a standing part of every edition (owner's word, 2026-11-26); $RVN is queued for Edition 3.
 Texts and images are saved with the edition’s records.
+
+## Edition 2 — third posting note (Thu Nov 26, 2026)
+The rebuilt Edition 2 was reposted a third time with a fully remade image set: all 15 images regenerated with reserved clothing — black sweaters worn under the labcoats. Same texts, same calls; only the images and links changed. Verified live on both platforms, 15 posts and 15 images each.
+X: https://x.com/xmoneyme/status/2126006233484140720
+Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3a7ebsoac2w
+These are the live links; the second-posting links above are retired.

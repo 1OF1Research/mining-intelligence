@@ -21,3 +21,4 @@ Global conditions · today's winners · the net-profit leaderboard · the electr
 
 Edition 1 — Tue Nov 25, 2026: https://x.com/xmoneyme/status/2125694598513107400 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n36dteb6vc2e
 Edition 2 — Thu Nov 26, 2026 (rebuilt and reposted the same day; final version carries the remade image set): https://x.com/xmoneyme/status/2126006233484140720 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3a7ebsoac2w
+Edition 3 — Fri Nov 27, 2026: https://x.com/xmoneyme/status/2126363597093712251 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3cpnuopjk2o

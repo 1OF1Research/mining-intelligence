@@ -25,7 +25,7 @@ Grades: (Edition 2 fills this in.)
 A nine-post thread on both platforms, built from the unprofitable-mining research report, with a fresh 1OF1 image on every post. Not a numbered edition; Edition 2 follows tomorrow morning as planned.
 - X: https://x.com/xmoneyme/status/2125741505314803796 (posted 2026-11-25 ~17:57–18:18 CST, read back live, all nine posts in order)
 - Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n36g522pns24 (posted 2026-11-25 ~18:28–19:20 CST, read back live, all nine posts in order)
-- Texts: ~/workspace/mining-intelligence/special-unprofitable-posts.txt; images: ~/workspace/mining-intelligence/special-unprofitable-images/
+- Texts: special-unprofitable-posts.txt; images: special-unprofitable-images/
 
 ## Edition 2 — Thu Nov 26, 2026
 Grades for Edition 1: difficulty +~9% Nov 26-27 CORRECT (live est. +9.49%, lands tonight); hashprice $25 at flat price ON TRACK but BTC +~3% moves landing zone to $26-$27; leaderboard order X9 > Z15 Pro > RTX 4090/PRL HOLDS; XEL stays off board.
@@ -39,7 +39,7 @@ Method improvement: outlook figures now carry the offsetting variable (price vs 
 Posting note: X https://x.com/xmoneyme/status/2125966547541774562 (Nov 26 08:54 CST) and Bluesky https://bsky.app/profile/1of1research.bsky.social/post/3n37x2pfn3s2o (Nov 26 09:04 CST); both 14 posts verified live in order. GAP: both threads are text-only — 14 images were generated in ChatGPT (conversation 6b08363b-5c40-83ea-a14d-908a6b0c0249) and saved in edition-002-images/, but the posting browser could not attach files (upload grant unavailable). Images also carry some invented in-image numbers; post texts carry the correct figures.
 
 ## Edition 2 — takedown note (Thu Nov 26, 2026, ~09:44–09:50 CST)
-On the owner's word, the Edition 2 threads were removed from both platforms in full (X: 14 posts across two passes, head 2125966547541774562 verified gone; Bluesky: 14 posts across two passes, head 3n37x2pfn3s2o verified "Post not found"). Reason: the Antminer X9 availability line ("pre-order only, no shipping proof yet") was challenged by the owner and sent back for a stronger research round. Round one (deep research, ~/workspace/research_notes/antminer-x9-shipping-status-20261126-1542/report.md) found the truth stronger than the post: reseller reporting (PC Praha, May 15 2026, updated Oct 18) says Bitmain cancelled the X9 in mid-May 2026 and refunded deposits before any unit shipped; OneMiners lists production halted; AsicProfit notes every offer is a pre-order. Round two (Grok cross-check + direct Reddit pass) runs before the rebuild. The edition is rebuilt on the corrected facts and reposted with its images at the full mark; the repost supersedes the links recorded above.
+On the owner's word, the Edition 2 threads were removed from both platforms in full (X: 14 posts across two passes, head 2125966547541774562 verified gone; Bluesky: 14 posts across two passes, head 3n37x2pfn3s2o verified "Post not found"). Reason: the Antminer X9 availability line ("pre-order only, no shipping proof yet") was challenged by the owner and sent back for a stronger research round. Round one (deep research, the deep research report) found the truth stronger than the post: reseller reporting (PC Praha, May 15 2026, updated Oct 18) says Bitmain cancelled the X9 in mid-May 2026 and refunded deposits before any unit shipped; OneMiners lists production halted; AsicProfit notes every offer is a pre-order. Round two (Grok cross-check + direct Reddit pass) runs before the rebuild. The edition is rebuilt on the corrected facts and reposted with its images at the full mark; the repost supersedes the links recorded above.
 
 ## Edition 2 — repost note (Thu Nov 26, 2026, ~10:26–10:30 CST)
 Research round two landed: the Grok cross-check (asked inside the X session) agreed on every load-bearing point — announced Dec 2025, cancelled mid-May 2026, deposits refunded, zero units shipped — and each of its checkable claims matched the firsthand sources from round one (PC Praha, OneMiners, AsicProfit). The Reddit threads themselves were reached only secondhand in both rounds; the verdict does not rest on them. Verdict stands at high confidence: the Antminer X9 was cancelled before any unit shipped.
@@ -56,7 +56,7 @@ Corrected calls (these are what Edition 3 grades):
 - $BTC difficulty +9.5% tonight; hashprice $26–$27 after, at ~$60,700 BTC. S21 XP loses ~$1.16/day at $0.10, break-even ~$0.086/kWh. $PRL network ~102 EH/s and rising. Vast verified 4090 host earnings ~$6/day.
 - Verdict: mine $ZEC where power is kind; $XMR belongs to CPUs; GPU owners mine $PRL or rent the card out; do not buy $BTC machines at 10-cent power or hashrate at market prices.
 - Wildcard of the day: $KALE on Stellar — proof-of-teamwork farming (plant, work, harvest), free to start in the web app; the money is small, the mechanism is the story. The wildcard slot is now a standing part of every edition (owner's word, 2026-11-26); $RVN is queued for Edition 3.
-Texts: ~/workspace/mining-intelligence/edition-002-posts-rebuilt.txt. Images: edition-002-images/ (originals plus img04-rebuilt-correction.png, img05-rebuilt-winner.png, img12-wildcard-kale.png).
+Texts: edition-002-posts-rebuilt.txt. Images: edition-002-images/ (originals plus img04-rebuilt-correction.png, img05-rebuilt-winner.png, img12-wildcard-kale.png).
 
 ## Edition 2 — second takedown note (Thu Nov 26, 2026, ~10:49–10:58 CST)
 On the owner's word, the rebuilt Edition 2 threads were removed from both platforms again — this time so the images can be remade with reserved clothing (black sweaters under the labcoats, his pick). Bluesky: all 15 posts deleted and verified (head reads "Post not found"; profile count fell exactly 15, 232 to 217). X: the deletion pass removed 11 live posts and verified the head, grading, and outlook URLs gone and the profile clear; the head post and the second post were already gone when the pass arrived, and the final two posts (verdict, close) were confirmed absent on two independent profile reads, so no Edition 2 post remains live on X either. Edition 1 and the research special are untouched on both platforms. The edition will be reposted with the remade image set; the new links supersede the repost links above when they land.
@@ -82,3 +82,19 @@ Posting note (completion, Nov 27): the image step was completed the same morning
 X: https://x.com/xmoneyme/status/2126363597093712251
 Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3cpnuopjk2o
 These are Edition 3's live links; the blocked note above stands as the run's record.
+
+## Wildcard pick for Edition 4 (owner's word, 2026-11-28 morning)
+Merged mining: Litecoin and Dogecoin mined together on one Scrypt machine — the owner's pick for Edition 4's wildcard slot. The run derives the pair's figures firsthand like every other board entry and labels the money honestly.
+
+## Edition 4 — Sat Nov 28, 2026
+Grades for Edition 3: hashprice near $27 if $BTC held $61,500 PARTLY CORRECT (condition failed — $BTC ~$59,900; hashprice $26.02); next adjustment about -5% around Dec 11-12 ON TRACK (est. -4.51% to -5.5%, block 979,776, about Dec 11); leaderboard Z15 Pro #1 / RTX 4090 on $PRL #2 HOLDS; S21 XP underwater at $0.10 HOLDS (today -$1.76, break-even $0.080); $ZEC network growth as the margin threat CHANGED in form (network flat ~37.6 GSol/s; the pressure was the $ZEC price, $754.88 to $723.68); Vast verified host ~$6/day still the honest figure (list typical $0.51/hr).
+Calls made:
+- Leaderboard at $0.10/kWh, economic net/day: 1) Antminer Z15 Pro ($ZEC) $11.55 at the $4,800 best verified offer (typical offers $7,799-$9,700 stated in the posts). 2) RTX 4090 on $PRL, owned card, $4.33 operating, $0.63 economic, break-even power $0.758/kWh.
+- $BTC hashprice $26.02/PH/day verified firsthand (Luxor $26.02; second reads $26.04 and ~$26.15 derived); next difficulty est. about -5% around Dec 11.
+- $BTC S21 XP loses $1.76/day at $0.10; break-even $0.080/kWh.
+- $ZEC stress figures (deep research round): Z15 Pro covers power down to $ZEC ~$211 and power plus machine cost down to ~$352 at $0.10/kWh.
+- Wildcard: merged mining $LTC + $DOGE on an Antminer L9 — gross $6.07/day combined (about 84% $DOGE), loses $2.01/day at $0.10, break-even power ~$0.075/kWh.
+- Verdict: mine $ZEC where power is kind; GPU owners mine $PRL or rent out; do not buy $BTC machines at 10-cent power; merged mining pays only at about 7-cent power or below.
+Method improvement: the winner's post now carries a stress figure — the coin price at which the leader stops paying — derived in the deep research round, so a single day's lead is never stated without its cushion.
+Posting note: pending the image and posting pass (15 images in ChatGPT, then X and Bluesky threads, 15 posts each with images) — links appended when the pass returns.
+Posting note (Edition 4, final): both threads posted and read back live, 15 posts and 15 images each. X: https://x.com/xmoneyme/status/2126675944924406181 — Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3euxcmqac2a. Images made in ChatGPT conversation 6b0ad0b7-a4d8-83e8-9d83-4ad0758e668f; the first posting pass could not attach its own session downloads, so the images were recovered into edition-004-images/ and granted as files to a fresh posting pass, which landed both threads whole.

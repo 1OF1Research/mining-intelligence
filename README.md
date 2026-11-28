@@ -22,3 +22,20 @@ Global conditions · today's winners · the net-profit leaderboard · the electr
 Edition 1 — Tue Nov 25, 2026: https://x.com/xmoneyme/status/2125694598513107400 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n36dteb6vc2e
 Edition 2 — Thu Nov 26, 2026 (rebuilt and reposted the same day; final version carries the remade image set): https://x.com/xmoneyme/status/2126006233484140720 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3a7ebsoac2w
 Edition 3 — Fri Nov 27, 2026: https://x.com/xmoneyme/status/2126363597093712251 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3cpnuopjk2o
+
+Edition 4 — Sat Nov 28, 2026: https://x.com/xmoneyme/status/2126675944924406181 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3euxcmqac2a
+
+## Going deeper
+
+The daily editions stay free, and every figure in them is derived in the open. For readers who want the full working behind the numbers, the series also offers three paid pieces:
+
+The Deep Report — the working behind Editions 1–3: what each rig on the board earns at six power prices, how long each machine takes to pay back its price, and a plain call for each rig class — buy, hold, shut off, or an honest no-call where the record is too thin. $25:
+https://buy.stripe.com/4gMfZg5cJ3xU5VsatU7IY00
+
+The Deep Report, weekly — the same full working, kept up as the series goes on, with each new report grading the calls the last one made. $29 a month:
+https://buy.stripe.com/14A8wOgVrb0m97EeKa7IY01
+
+The Data Pack — the tables behind Editions 1–3: the rig leaderboard, the power ladder, and the market backdrop for each day, plus the methods page that shows how every figure was worked out. $29:
+https://buy.stripe.com/00w6oG9sZ3xU97E31s7IY04
+
+All three are built from the same open records as the free editions, and the series grades its own calls in public, in the editions that follow.

@@ -1,0 +1,313 @@
+Crypto Mining Profitability — Edition 4 — Sat Nov 28, 2026
+Build note: character counts checked by script; X <=280, Bluesky <=300 for every post.
+
+=== X THREAD (@xmoneyme) ===
+
+--- X post 1/15 (146 chars)
+Crypto Mining Profitability — Edition 4
+
+Saturday, Nov 28, 2026
+
+Bitcoin slipped, and the board tightened.
+
+Here is the money today, coin by coin.
+
+--- X post 2/15 (176 chars)
+Global conditions
+
+$BTC is about $59,900.
+
+Difficulty is 145.09T, steady since Thursday's rise.
+
+Hashprice is $26.02 per PH a day.
+
+Fees are under 1% of the reward. No cushion.
+
+--- X post 3/15 (201 chars)
+Grading yesterday
+
+Hashprice call: partly right. We said near $27 if $BTC held $61,500. It fell to $59,900, and hashprice is $26.02.
+
+Next cut call: on track, about -5% near Dec 11.
+
+Board order holds.
+
+--- X post 4/15 (216 chars)
+Today's winner: $ZEC
+
+An Antminer Z15 Pro grosses $23.16 a day.
+
+After fees and 10-cent power, it keeps $15.93.
+
+After the machine's cost, $11.55 a day.
+
+Best offer found: $4,800. Typical offers run $7,799 to $9,700.
+
+--- X post 5/15 (223 chars)
+How far can $ZEC fall?
+
+We ran the stress test.
+
+At 10-cent power, the Z15 Pro covers its power bill down to about $211.
+
+It covers power plus the machine's cost down to about $352.
+
+$ZEC is $724 today. The cushion is real.
+
+--- X post 6/15 (174 chars)
+Best GPU coin: $PRL
+
+An RTX 4090 grosses $5.25 a day on $PRL.
+
+After fees and power, $4.33 a day for a card you already own.
+
+The $PRL network is about 97 EH/s, broadly flat.
+
+--- X post 7/15 (224 chars)
+Net profit leaderboard, at $0.10/kWh
+
+1. Antminer Z15 Pro, $ZEC: $11.55 a day
+2. RTX 4090, $PRL, owned card: $0.63 a day after its cost
+
+$XMR stays CPU mining. A good desktop chip grosses about $0.32 a day. Small and steady.
+
+--- X post 8/15 (198 chars)
+Electricity frontier, Z15 Pro on $ZEC
+
+At 2 cents: $21.16 a day
+At 5 cents: $19.20
+At 8 cents: $17.24
+At 10 cents: $15.93
+At 15 cents: $12.66
+At 20 cents: $9.39
+
+Cheap power is still the whole game.
+
+--- X post 9/15 (221 chars)
+$BTC machines at 10-cent power
+
+An S21 XP grosses $7.03 a day and pays $8.57 for power.
+
+That is $1.76 a day under water.
+
+Break-even power is about 8 cents.
+
+People run them on sunk hardware, cheap power, and heat reuse.
+
+--- X post 10/15 (209 chars)
+Rental frontier
+
+A rented RTX 4090 lists at about $0.51 an hour on Vast.
+
+A list price is not income. Verified host earnings are still about $6 a day.
+
+Renting rivals mining $PRL, when the card actually rents.
+
+--- X post 11/15 (207 chars)
+Inefficiency of the day
+
+On Thursday the $BTC chain went 98 minutes without a single block.
+
+Fees that day were under 1% of what miners were paid.
+
+When blocks run slow, there is no fee cushion to soften it.
+
+--- X post 12/15 (208 chars)
+Emerging opportunities
+
+A difficulty cut of about 5% is tracking for Dec 11.
+
+That would hand back part of Thursday's rise.
+
+Machines that survive this month get paid more next month, without spending a cent.
+
+--- X post 13/15 (254 chars)
+Wildcard of the day: merged mining
+
+One Scrypt machine mines $LTC and $DOGE at the same time, for the same power.
+
+An Antminer L9 grosses $6.07 a day that way. About $5 of it is $DOGE.
+
+At 10-cent power it loses $2.01 a day. Break-even is near 7.5 cents.
+
+--- X post 14/15 (231 chars)
+Forward outlook
+
+24h: hashprice near $26 while $BTC holds near $59,900.
+
+7d: the Dec 11 difficulty cut stays the story, near -5%.
+
+30d: $ZEC price decides the board. Its cushion runs to about $352.
+
+90d: cheap, flexible power wins.
+
+--- X post 15/15 (205 chars)
+Verdict
+
+Mine $ZEC where power is kind.
+
+Own a GPU: mine $PRL, or rent the card out.
+
+Do not buy $BTC machines at 10-cent power.
+
+Merged mining pays at about 7-cent power or below today.
+
+See you tomorrow.
+
+=== BLUESKY THREAD (@1of1research.bsky.social) ===
+
+--- Bluesky post 1/15 (159 chars)
+Crypto Mining Profitability — Edition 4
+
+Saturday, Nov 28, 2026
+
+Bitcoin eased back, and every margin felt it.
+
+Here is today's board, worked out coin by coin.
+
+--- Bluesky post 2/15 (185 chars)
+The world today
+
+$BTC sits near $59,900.
+
+Difficulty holds at 145.09T after Thursday's climb.
+
+Hashprice pays $26.02 per PH a day.
+
+Fees add less than 1% on top, so they soften nothing.
+
+--- Bluesky post 3/15 (227 chars)
+Yesterday's calls, graded
+
+We called hashprice near $27 if $BTC held $61,500. It slipped to $59,900, and hashprice came in at $26.02. Partly right, and the miss is the price.
+
+The coming cut still tracks near -5% around Dec 11.
+
+--- Bluesky post 4/15 (253 chars)
+First place again: $ZEC
+
+A Z15 Pro brings in $23.16 a day gross.
+
+Take away fees and 10-cent power and $15.93 stays.
+
+Take away the machine's cost too and it is $11.55 a day.
+
+The best offer we found is $4,800. Most offers sit between $7,799 and $9,700.
+
+--- Bluesky post 5/15 (268 chars)
+We stress-tested the leader
+
+How far would $ZEC have to fall?
+
+To about $211 before the Z15 Pro stops covering its power at 10 cents.
+
+To about $352 before it stops covering power and its own cost.
+
+Today $ZEC is $724. There is room, and this coin can still move fast.
+
+--- Bluesky post 6/15 (173 chars)
+The GPU story: $PRL
+
+An RTX 4090 you already own grosses $5.25 a day.
+
+After fees and power, $4.33 a day stays with you.
+
+The $PRL network sits near 97 EH/s, steady for now.
+
+--- Bluesky post 7/15 (212 chars)
+The leaderboard, at $0.10/kWh
+
+1. Antminer Z15 Pro on $ZEC: $11.55 a day
+2. RTX 4090 on $PRL, already owned: $0.63 a day after its cost
+
+$XMR remains a CPU coin. A strong desktop chip grosses roughly $0.32 a day.
+
+--- Bluesky post 8/15 (212 chars)
+What power price does to $ZEC
+
+Z15 Pro, money kept per day:
+
+2 cents: $21.16
+5 cents: $19.20
+8 cents: $17.24
+10 cents: $15.93
+15 cents: $12.66
+20 cents: $9.39
+
+Power price is still the biggest lever on the board.
+
+--- Bluesky post 9/15 (241 chars)
+Bitcoin machines at 10-cent power
+
+An S21 XP takes in $7.03 a day and spends $8.57 on power.
+
+It runs $1.76 a day short, and breaks even near 8-cent power.
+
+Owners keep them going on hardware already paid for, cheaper power, and winter heat.
+
+--- Bluesky post 10/15 (206 chars)
+Renting a card out
+
+An RTX 4090 lists near $0.51 an hour on Vast today.
+
+Listings are not earnings. Hosts we can verify still land near $6 a day.
+
+When a card truly rents, renting stands beside mining $PRL.
+
+--- Bluesky post 11/15 (195 chars)
+Today's inefficiency
+
+On Thursday, $BTC went 98 minutes without one block.
+
+Fees made up less than 1% of miner pay that day.
+
+Slow blocks and thin fees together are why thin margins feel thinner.
+
+--- Bluesky post 12/15 (191 chars)
+What is opening up
+
+Difficulty is tracking about 5% lower for Dec 11.
+
+That returns part of Thursday's rise to everyone still running.
+
+Staying on through a hard month can pay, all by itself.
+
+--- Bluesky post 13/15 (260 chars)
+Wildcard: two coins, one machine
+
+Scrypt machines mine $LTC and $DOGE together, on one power bill.
+
+An Antminer L9 grosses $6.07 a day combined, and about $5 of that is $DOGE.
+
+At 10-cent power it loses $2.01 a day. It needs power near 7.5 cents to break even.
+
+--- Bluesky post 14/15 (224 chars)
+Looking ahead
+
+24h: hashprice near $26 while $BTC stays near $59,900.
+
+7d: all eyes on the Dec 11 cut, near -5%.
+
+30d: $ZEC's price runs this board, with room down to about $352.
+
+90d: low-cost, flexible power keeps winning.
+
+--- Bluesky post 15/15 (228 chars)
+The verdict
+
+Mine $ZEC where your power is kind.
+
+GPU on the shelf? Mine $PRL, or rent the card.
+
+Skip new $BTC machines at 10-cent power.
+
+Merged mining needs power near 7 cents or less today.
+
+Back tomorrow with fresh numbers.
+
+=== LIVE LINKS ===
+X: https://x.com/xmoneyme/status/2126675944924406181
+Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3euxcmqac2a
+Both threads read back live: 15 posts each, every post with its image, in order.
+ChatGPT conversation: https://chatgpt.com/c/6b0ad0b7-a4d8-83e8-9d83-4ad0758e668f
+Images: 15 images, one per post, made for this edition.

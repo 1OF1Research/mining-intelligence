@@ -25,6 +25,8 @@ Edition 3 — Fri Nov 27, 2026: https://x.com/xmoneyme/status/212636359709371225
 
 Edition 4 — Sat Nov 28, 2026: https://x.com/xmoneyme/status/2126675944924406181 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3euxcmqac2a
 
+Edition 5 — Sun Nov 29, 2026: https://x.com/xmoneyme/status/2127069579386011987 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3hmnuapvk2p
+
 ## Going deeper
 
 The daily editions stay free, and every figure in them is derived in the open. For readers who want the full working behind the numbers, the series also offers three paid pieces:

@@ -1,0 +1,301 @@
+Crypto Mining Profitability — Edition 6 — Mon Nov 30, 2026
+Build note: character counts checked by script; X <=280, Bluesky <=300 for every post.
+Live links: X https://x.com/xmoneyme/status/2127490774208000510 — Bluesky https://bsky.app/profile/1of1research.bsky.social/post/3n3kk5nare22l (both threads 15 posts, 15 images, read back live).
+
+=== X THREAD (@xmoneyme) ===
+
+--- X post 1/15 (145 chars)
+Crypto Mining Profitability — Edition 6
+
+Monday, Nov 30, 2026
+
+Hashprice rose while the price stood still. Here is what that means, coin by coin.
+
+--- X post 2/15 (181 chars)
+Global conditions
+
+$BTC is about $59,300.
+
+Difficulty is 145.09T, steady since Thursday.
+
+Hashprice is about $27.40 per PH a day.
+
+Machines are off, and the ones still on earn more.
+
+--- X post 3/15 (184 chars)
+Grading yesterday
+
+Hashprice call: partly right. We said near $26, it is $27.40.
+
+Difficulty call: changed. The December cut now tracks -11.5% to -11.8%, not -7.6%.
+
+Board order holds.
+
+--- X post 4/15 (196 chars)
+Today's winner: $ZEC
+
+An Antminer Z15 Pro grosses $24.35 a day.
+
+After fees and 10-cent power, it keeps $17.09.
+
+After the machine's cost, $10.79 a day.
+
+Best offer found: $6,899. Typical: $9,700.
+
+--- X post 5/15 (182 chars)
+Why the winner pays more today
+
+$ZEC rose from $727 to $769 in a day.
+
+The network did not move the board this time. The price did.
+
+Same machine, same power bill, better coin price.
+
+--- X post 6/15 (198 chars)
+How far can $ZEC fall?
+
+At 10-cent power and the $6,899 price, the Z15 Pro covers its power bill down to about $213.
+
+It covers power plus the machine's cost down to about $418.
+
+$ZEC is $769 today.
+
+--- X post 7/15 (175 chars)
+Best GPU coin: $PRL
+
+An RTX 4090 grosses $5.01 a day on $PRL.
+
+After fees and power, $4.10 a day for a card you already own.
+
+The $PRL network is about 100 EH/s, broadly flat.
+
+--- X post 8/15 (195 chars)
+Net profit leaderboard, at $0.10/kWh
+
+1. Antminer Z15 Pro, $ZEC: $10.79 a day
+2. RTX 4090, $PRL, owned card: $0.40 a day after its cost
+
+$XMR stays CPU mining: small, steady, and honest about it.
+
+--- X post 9/15 (199 chars)
+Electricity frontier, Z15 Pro on $ZEC
+
+At 2 cents: $22.32 a day
+At 5 cents: $20.36
+At 8 cents: $18.40
+At 10 cents: $17.09
+At 15 cents: $13.82
+At 20 cents: $10.55
+
+Cheap power is still the whole game.
+
+--- X post 10/15 (224 chars)
+$BTC machines at 10-cent power
+
+An S21 XP grosses $7.40 a day and pays $8.57 for power.
+
+That is $1.39 a day under water, less than yesterday.
+
+Break-even power is about 8.4 cents.
+
+Sunk hardware and heat reuse keep them on.
+
+--- X post 11/15 (209 chars)
+Rental frontier
+
+A rented RTX 4090 lists at about $0.52 an hour on Vast.
+
+A list price is not income. Verified host earnings are still about $6 a day.
+
+Renting rivals mining $PRL, when the card actually rents.
+
+--- X post 12/15 (218 chars)
+Inefficiency of the day
+
+The December difficulty estimate deepened from -7.6% to about -11.6% in one day.
+
+Only 21.6% of the period is in.
+
+December power bought on yesterday's range is a plan built on a moving number.
+
+--- X post 13/15 (247 chars)
+Wildcard of the day: $HNT
+
+Helium pays for real wireless coverage, not hashes.
+
+A well-placed hotspot carries real traffic and earns small money. $HNT is $0.217, down about 39% in a month, while coverage keeps growing.
+
+The mechanism is the story.
+
+--- X post 14/15 (199 chars)
+Outlook
+
+24h: hashprice near $27 if $BTC holds.
+
+7d: the December cut stays a range until more blocks are in.
+
+30d: $ZEC's price is the leader's main variable again.
+
+90d: cheap, flexible power wins.
+
+--- X post 15/15 (144 chars)
+Verdict
+
+Mine $ZEC where power is kind.
+
+Own a GPU: mine $PRL or rent the card out.
+
+Do not buy $BTC machines at 10-cent power.
+
+— 1OF1 Research
+
+=== BLUESKY THREAD (@1of1research.bsky.social) ===
+
+--- Bluesky post 1/15 (160 chars)
+Crypto Mining Profitability — Edition 6
+
+Monday, Nov 30, 2026
+
+A quiet price, a busier board. Hashprice climbed on its own today.
+
+The full count, coin by coin.
+
+--- Bluesky post 2/15 (210 chars)
+Where things stand
+
+$BTC sits near $59,300.
+
+Difficulty holds at 145.09T after Thursday's rise.
+
+Hashprice pays about $27.40 per PH a day.
+
+Fewer machines are on, so each one still running takes a larger share.
+
+--- Bluesky post 3/15 (210 chars)
+Yesterday, graded
+
+We called hashprice near $26. It is $27.40. Partly right, and we say so.
+
+We called a December difficulty cut of -7% to -7.6%. It now reads -11.5% to -11.8%. Changed.
+
+The board order stands.
+
+--- Bluesky post 4/15 (222 chars)
+First place: $ZEC
+
+A Z15 Pro brings in $24.35 a day gross.
+
+Take away fees and 10-cent power: $17.09 stays.
+
+Take away the machine's own cost too: $10.79 a day.
+
+Cheapest verified offer: $6,899. Usual asking price: $9,700.
+
+--- Bluesky post 5/15 (185 chars)
+What moved the winner
+
+Yesterday $ZEC traded at $727. Today it is $769.
+
+This time the coin's price did the work, not its network.
+
+The machine is unchanged. Its day simply pays better.
+
+--- Bluesky post 6/15 (220 chars)
+The $ZEC cushion
+
+At 10-cent power, this machine pays its power bill until $ZEC falls near $213.
+
+It pays power and its own cost until about $418.
+
+Today $ZEC trades at $769. The cushion is wide, at a higher entry price.
+
+--- Bluesky post 7/15 (188 chars)
+Best coin for a graphics card: $PRL
+
+An RTX 4090 earns $5.01 a day gross on $PRL.
+
+For a card already on your desk: $4.10 a day after fees and power.
+
+The $PRL network holds near 100 EH/s.
+
+--- Bluesky post 8/15 (205 chars)
+The leaderboard, at $0.10/kWh
+
+1. Antminer Z15 Pro on $ZEC: $10.79 a day, full cost counted
+2. RTX 4090 on $PRL, card already owned: $0.40 a day
+
+$XMR remains CPU work: modest, steady, and priced honestly.
+
+--- Bluesky post 9/15 (201 chars)
+What power does to the winner
+
+Z15 Pro on $ZEC, after power:
+
+2 cents: $22.32 a day
+5 cents: $20.36
+8 cents: $18.40
+10 cents: $17.09
+15 cents: $13.82
+20 cents: $10.55
+
+The power bill writes the result.
+
+--- Bluesky post 10/15 (250 chars)
+$BTC rigs at 10-cent power
+
+An S21 XP takes in $7.40 a day and spends $8.57 on power.
+
+That is $1.39 a day the wrong side of even, a smaller gap than yesterday.
+
+It breaks even near 8.4-cent power.
+
+Sunk hardware and winter heat keep such rigs going.
+
+--- Bluesky post 11/15 (215 chars)
+Renting the card instead
+
+An RTX 4090 lists near $0.52 an hour on Vast just now.
+
+Listings are not earnings. Hosts we can verify still see about $6 a day.
+
+When a card truly rents, renting stands beside mining $PRL.
+
+--- Bluesky post 12/15 (248 chars)
+Today's inefficiency
+
+One day moved the December difficulty reading from -7.6% to about -11.6%.
+
+Barely a fifth of the period has passed.
+
+A reading that young is a weather note, not a plan. December power bought on it is bought on a moving number.
+
+--- Bluesky post 13/15 (269 chars)
+Wildcard: $HNT
+
+Helium pays for wireless coverage that real devices use, not for hashes.
+
+A hotspot in the right place earns small money carrying real traffic. $HNT trades at $0.217, down about 39% in a month, even as its coverage grows.
+
+Worth knowing, sized honestly.
+
+--- Bluesky post 14/15 (223 chars)
+Looking ahead
+
+24 hours: hashprice near $27 while $BTC holds.
+
+7 days: the December cut stays a range until more blocks land.
+
+30 days: $ZEC's price leads again. Watch it first.
+
+90 days: kind, flexible power keeps winning.
+
+--- Bluesky post 15/15 (152 chars)
+The verdict
+
+Mine $ZEC where power is kind.
+
+Card owners: mine $PRL, or rent the card out.
+
+Leave $BTC machines alone at 10-cent power.
+
+— 1OF1 Research

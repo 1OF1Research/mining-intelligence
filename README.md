@@ -28,8 +28,8 @@ Edition 4 — Sat Nov 28, 2026: https://x.com/xmoneyme/status/212667594492440618
 Edition 5 — Sun Nov 29, 2026: https://x.com/xmoneyme/status/2127069579386011987 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3hmnuapvk2p
 
 Edition 6 — Mon Nov 30, 2026: https://x.com/xmoneyme/status/2127490774208000510 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3kk5nare22l
-Edition 7 — Tue Dec 1, 2026: https://x.com/xmoneyme/status/2127791777323074028 · Bluesky: not posted
-Edition 8 — Wed Dec 2, 2026: https://x.com/xmoneyme/status/2128165997676777685 · Bluesky: not posted
+Edition 7 — Tue Dec 1, 2026: https://x.com/xmoneyme/status/2127791777323074028 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3t6o5idy227
+Edition 8 — Wed Dec 2, 2026: https://x.com/xmoneyme/status/2128165997676777685 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3ta35rjik2l
 Edition 9 — Thu Dec 3, 2026: https://x.com/xmoneyme/status/2128514769024090360 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3rneym3b22z
 
 ## Going deeper
@@ -46,3 +46,10 @@ The Data Pack — the tables behind Editions 1–3: the rig leaderboard, the pow
 https://buy.stripe.com/00w6oG9sZ3xU97E31s7IY04
 
 All three are built from the same open records as the free editions, and the series grades its own calls in public, in the editions that follow.
+
+Edition 10 — Thu Dec 4, 2026: https://x.com/xmoneyme/status/2128752801660739620 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3tcha76z22c
+Edition 11 — Sat Dec 5, 2026: https://x.com/xmoneyme/status/2129242235606896888 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3woyie6ak2b
+Edition 12 — Sun Dec 6, 2026: https://x.com/xmoneyme/status/2129602198040617195 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3z6q5teh22v
+Edition 13 — Mon Dec 7, 2026: https://x.com/xmoneyme/status/2129979552361234617 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n43sflsz6s2k
+Edition 14 — Tue Dec 8, 2026: https://x.com/xmoneyme/status/2130327571577635306 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n46a66whrk2b
+Edition 15 — Wed Dec 9, 2026: Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n4aptc3uq22g · X thread pending (the account is held at a verification check)

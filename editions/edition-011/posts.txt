@@ -1,0 +1,331 @@
+Crypto Mining Profitability — Edition 11 — Sat Dec 5, 2026
+Build note: character counts checked by script; X <=280, Bluesky <=300 for every post, footer posts included. Paid footer appended at build time from paid-footer.md, split only between paragraphs / before each link, links whole.
+Live links: X https://x.com/xmoneyme/status/2129242235606896888 (posted Dec 5, 2026, 09:51 CST, 22 posts verified live, images on posts 1-15) — Bluesky https://bsky.app/profile/1of1research.bsky.social/post/3n3woyie6ak2b (posted Dec 5, 2026, 10:11 CST, 22 posts verified live, images on posts 1-15). Images made in ChatGPT conversation 6b14247c-4e24-83ea-b53d-75598ef041ba; the first posting pass could not attach its own session downloads, so the images were recovered into edition-011-images/ and granted as files to a fresh posting pass, which landed both threads whole.
+
+=== X THREAD (@xmoneyme) ===
+
+--- X post 1/22 (188 chars)
+Crypto Mining Profitability — Edition 11
+
+Saturday, Dec 5, 2026
+
+$BTC fell hard in a day, hashprice went under $20, and we priced the shutdown question as a ladder. The full count follows.
+
+--- X post 2/22 (204 chars)
+Global conditions
+
+$BTC is about $43,135, down about 16% on its day read, with a low near $40,833.
+
+Difficulty is 145.09T.
+
+Hashprice is about $19.50 per PH a day.
+
+The December cut tracks -6.1% to -6.3%.
+
+--- X post 3/22 (191 chars)
+Grading yesterday
+
+Hashprice call: the $23 figure held only while $BTC did. It fell, so the call's condition failed.
+
+Difficulty call: holds. The cut reads -6.1% to -6.3%.
+
+Board order holds.
+
+--- X post 4/22 (179 chars)
+Today's winner: $ZEC
+
+An Antminer Z15 Pro grosses $26.12 a day.
+
+After fees and 10-cent power, it keeps $18.80.
+
+After the machine's cost at the typical $9,700 price, $9.94 a day.
+
+--- X post 5/22 (194 chars)
+A hard day for the winner too
+
+$ZEC gave back part of yesterday's surge, from near $952 to about $800.
+
+The lead narrowed. It did not change hands.
+
+Its price is still the variable that matters.
+
+--- X post 6/22 (186 chars)
+How far can $ZEC fall?
+
+At 10-cent power and the typical machine price, the Z15 Pro covers its power bill down to about $208.
+
+It covers power plus the machine's cost down to about $489.
+
+--- X post 7/22 (161 chars)
+Best GPU coin: $PRL
+
+An RTX 4090 grosses $3.88 a day on $PRL.
+
+After fees and power, $2.82 a day for a card you already own.
+
+The $PRL network is about 104 EH/s.
+
+--- X post 8/22 (198 chars)
+Net profit leaderboard, at $0.10/kWh
+
+1. Antminer Z15 Pro, $ZEC: $9.94 a day
+2. RTX 4090, $PRL, owned card: -$0.88 a day after its cost
+
+The card pays its power bill. Its own cost stays ahead of it.
+
+--- X post 9/22 (199 chars)
+Electricity frontier, Z15 Pro on $ZEC
+
+At 2 cents: $24.03 a day
+At 5 cents: $22.07
+At 8 cents: $20.11
+At 10 cents: $18.80
+At 15 cents: $15.53
+At 20 cents: $12.26
+
+Cheap power is still the whole game.
+
+--- X post 10/22 (203 chars)
+$BTC machines at 10-cent power
+
+An S21 XP grosses $5.27 a day and pays $8.57 for power.
+
+That is $3.46 a day under water.
+
+Break-even power is about 6.0 cents.
+
+Sunk hardware and heat reuse keep them on.
+
+--- X post 11/22 (213 chars)
+Is there one price where miners quit?
+
+No. At 10-cent power an S21 XP covers its bill near $BTC $72,400.
+
+At 5-cent power the same machine covers it near $36,200 — under today's price.
+
+It is a ladder, not a line.
+
+--- X post 12/22 (209 chars)
+Rental frontier
+
+A rented RTX 4090 lists at about $0.47 an hour on Vast.
+
+A list price is not income. Verified host earnings are still about $6 a day.
+
+Renting rivals mining $PRL, when the card actually rents.
+
+--- X post 13/22 (172 chars)
+Inefficiency of the day
+
+Asking for one shutdown price.
+
+Each machine on each power contract has its own rung.
+
+Price the rung you stand on, not the average you read about.
+
+--- X post 14/22 (246 chars)
+Wildcard of the day: $XTM
+
+Tari splits its blocks across four kinds of work, about a quarter each — CPUs, graphics cards, ASICs, and merge mining beside $XMR at no extra work.
+
+Start in its desktop app. The money is small; the split is the story.
+
+--- X post 15/22 (218 chars)
+Outlook and verdict
+
+24h: hashprice near $19-$20 if $BTC holds. 30d: $ZEC's price leads.
+
+Mine $ZEC where power is kind. Own a GPU: mine $PRL or rent it out.
+
+Do not buy $BTC machines at 10-cent power.
+
+— 1OF1 Research
+
+--- X footer post 16/22 (12 chars)
+Going deeper
+
+--- X footer post 17/22 (178 chars)
+The daily editions stay free, and every figure in them is derived in the open. For readers who want the full working behind the numbers, the series also offers three paid pieces:
+
+--- X footer post 18/22 (270 chars)
+The Deep Report — the working behind Editions 1–3: what each rig on the board earns at six power prices, how long each machine takes to pay back its price, and a plain call for each rig class — buy, hold, shut off, or an honest no-call where the record is too thin. $25:
+
+--- X footer post 19/22 (46 chars)
+https://buy.stripe.com/4gMfZg5cJ3xU5VsatU7IY00
+
+--- X footer post 20/22 (197 chars)
+The Deep Report, weekly — the same full working, kept up as the series goes on, with each new report grading the calls the last one made. $29 a month:
+https://buy.stripe.com/14A8wOgVrb0m97EeKa7IY01
+
+--- X footer post 21/22 (242 chars)
+The Data Pack — the tables behind Editions 1–3: the rig leaderboard, the power ladder, and the market backdrop for each day, plus the methods page that shows how every figure was worked out. $29:
+https://buy.stripe.com/00w6oG9sZ3xU97E31s7IY04
+
+--- X footer post 22/22 (144 chars)
+All three are built from the same open records as the free editions, and the series grades its own calls in public, in the editions that follow.
+
+=== BLUESKY THREAD (@1of1research.bsky.social) ===
+
+--- Bluesky post 1/22 (185 chars)
+Crypto Mining Profitability — Edition 11
+
+Saturday, Dec 5, 2026
+
+A sharp fall for $BTC, hashprice below $20, and the shutdown question answered as a ladder of prices. Here is the count.
+
+--- Bluesky post 2/22 (206 chars)
+Where things stand
+
+$BTC trades near $43,135, down about 16% on the day read, low near $40,833.
+
+Difficulty holds at 145.09T.
+
+Hashprice pays about $19.50 per PH a day.
+
+December's cut reads -6.1% to -6.3%.
+
+--- Bluesky post 3/22 (220 chars)
+Yesterday, graded
+
+We said hashprice near $23 while $BTC held near $51,900. $BTC fell, so that condition failed.
+
+The December cut call stands, now -6.1% to -6.3% at about 55% of the period gone.
+
+The board order stands.
+
+--- Bluesky post 4/22 (181 chars)
+First place: $ZEC
+
+A Z15 Pro brings in $26.12 a day gross.
+
+Take away fees and 10-cent power: $18.80 stays.
+
+Take away the machine's own cost at the usual $9,700 price: $9.94 a day.
+
+--- Bluesky post 5/22 (202 chars)
+What moved the winner
+
+$ZEC eased from near $952 to about $800 today, giving back part of its surge.
+
+The lead is narrower than yesterday.
+
+The order is the same, and its price remains the one to watch.
+
+--- Bluesky post 6/22 (201 chars)
+The $ZEC cushion
+
+At 10-cent power, this machine pays its power bill until $ZEC falls near $208.
+
+It pays power and its own cost until about $489.
+
+Today's read is near $800. The cushion is still wide.
+
+--- Bluesky post 7/22 (185 chars)
+Best coin for a graphics card: $PRL
+
+An RTX 4090 earns $3.88 a day gross on $PRL.
+
+For a card already on your desk: $2.82 a day after fees and power.
+
+The $PRL network is near 104 EH/s.
+
+--- Bluesky post 8/22 (204 chars)
+The leaderboard, at $0.10/kWh
+
+1. Antminer Z15 Pro on $ZEC: $9.94 a day, full cost counted
+2. RTX 4090 on $PRL, card already owned: -$0.88 a day
+
+The card pays its power bill. Its own cost is ahead of it.
+
+--- Bluesky post 9/22 (201 chars)
+What power does to the winner
+
+Z15 Pro on $ZEC, after power:
+
+2 cents: $24.03 a day
+5 cents: $22.07
+8 cents: $20.11
+10 cents: $18.80
+15 cents: $15.53
+20 cents: $12.26
+
+The power bill writes the result.
+
+--- Bluesky post 10/22 (220 chars)
+$BTC rigs at 10-cent power
+
+An S21 XP takes in $5.27 a day and spends $8.57 on power.
+
+That is $3.46 a day the wrong side of even.
+
+It breaks even near 6.0-cent power.
+
+Sunk hardware and winter heat keep such rigs going.
+
+--- Bluesky post 11/22 (221 chars)
+One shutdown price? There is not one
+
+At 10-cent power, an S21 XP needs $BTC near $72,400 to cover its bill.
+
+At 5-cent power, the same rig needs only about $36,200 — below today's price.
+
+Each rig stands on its own rung.
+
+--- Bluesky post 12/22 (215 chars)
+Renting the card instead
+
+An RTX 4090 lists near $0.47 an hour on Vast just now.
+
+Listings are not earnings. Hosts we can verify still see about $6 a day.
+
+When a card truly rents, renting stands beside mining $PRL.
+
+--- Bluesky post 13/22 (181 chars)
+Today's inefficiency
+
+Looking for a single shutdown price.
+
+The average hides the ladder: efficiency and the power contract set each rung.
+
+Work out your own rung before you decide.
+
+--- Bluesky post 14/22 (237 chars)
+Wildcard: $XTM
+
+Tari shares its blocks across four kinds of work, about a quarter each: processors, graphics cards, ASICs, and merge mining beside $XMR for no extra work.
+
+Its desktop app is the easy start. Small money; a careful design.
+
+--- Bluesky post 15/22 (264 chars)
+Looking ahead, and the verdict
+
+24 hours: hashprice near $19-$20 while $BTC holds.
+
+30 days: $ZEC's price leads again. Watch it first.
+
+Mine $ZEC where power is kind. Card owners: mine $PRL, or rent out. Leave $BTC machines alone at 10-cent power.
+
+— 1OF1 Research
+
+--- Bluesky footer post 16/22 (12 chars)
+Going deeper
+
+--- Bluesky footer post 17/22 (178 chars)
+The daily editions stay free, and every figure in them is derived in the open. For readers who want the full working behind the numbers, the series also offers three paid pieces:
+
+--- Bluesky footer post 18/22 (270 chars)
+The Deep Report — the working behind Editions 1–3: what each rig on the board earns at six power prices, how long each machine takes to pay back its price, and a plain call for each rig class — buy, hold, shut off, or an honest no-call where the record is too thin. $25:
+
+--- Bluesky footer post 19/22 (46 chars)
+https://buy.stripe.com/4gMfZg5cJ3xU5VsatU7IY00
+
+--- Bluesky footer post 20/22 (197 chars)
+The Deep Report, weekly — the same full working, kept up as the series goes on, with each new report grading the calls the last one made. $29 a month:
+https://buy.stripe.com/14A8wOgVrb0m97EeKa7IY01
+
+--- Bluesky footer post 21/22 (242 chars)
+The Data Pack — the tables behind Editions 1–3: the rig leaderboard, the power ladder, and the market backdrop for each day, plus the methods page that shows how every figure was worked out. $29:
+https://buy.stripe.com/00w6oG9sZ3xU97E31s7IY04
+
+--- Bluesky footer post 22/22 (144 chars)
+All three are built from the same open records as the free editions, and the series grades its own calls in public, in the editions that follow.

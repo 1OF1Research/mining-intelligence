@@ -1,6 +1,6 @@
 Crypto Mining Profitability — Edition 15 — Wed Dec 9, 2026
 Build note: character counts checked by script; X <=280, Bluesky <=300 for every post, footer posts included. Paid footer appended at build time from paid-footer.md, split only between paragraphs / before each link, links whole.
-Live links: Bluesky https://bsky.app/profile/1of1research.bsky.social/post/3n4aptc3uq22g (posted Dec 9, 09:53 CST, 22 posts verified live, images on posts 1-15). X: NOT POSTED — X holds @xmoneyme at a human-verification gate (QR scan with a phone camera, x.com/account/access) that only the owner can clear in person; two clearing attempts in the cloud browser did not pass it. Images: edition-015-images/ (15 files), ChatGPT conversation 6b196a94-ca7c-83ea-b420-8cf3ae91ed12.
+Live links: Bluesky https://bsky.app/profile/1of1research.bsky.social/post/3n4aptc3uq22g (posted Dec 9, 09:53 CST, 22 posts verified live, images on posts 1-15). X https://x.com/xmoneyme/status/2130743396704702537 (posted Dec 9, 13:16 CST, after the owner cleared the account verification check himself; 22 posts read back live in order, images on posts 1-15). Images: edition-015-images/ (15 files), ChatGPT conversation 6b196a94-ca7c-83ea-b420-8cf3ae91ed12.
 
 === X THREAD (@xmoneyme) ===
 

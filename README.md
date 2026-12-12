@@ -52,4 +52,6 @@ Edition 11 — Sat Dec 5, 2026: https://x.com/xmoneyme/status/212924223560689688
 Edition 12 — Sun Dec 6, 2026: https://x.com/xmoneyme/status/2129602198040617195 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n3z6q5teh22v
 Edition 13 — Mon Dec 7, 2026: https://x.com/xmoneyme/status/2129979552361234617 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n43sflsz6s2k
 Edition 14 — Tue Dec 8, 2026: https://x.com/xmoneyme/status/2130327571577635306 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n46a66whrk2b
-Edition 15 — Wed Dec 9, 2026: Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n4aptc3uq22g · X thread pending (the account is held at a verification check)
+Edition 15 — Wed Dec 9, 2026: https://x.com/xmoneyme/status/2130743396704702537 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n4aptc3uq22g
+Edition 16 — Thu Dec 10, 2026: https://x.com/xmoneyme/status/2131504288014999865 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n4gfv6o74s2a
+Edition 17 — Fri Dec 11, 2026: https://x.com/xmoneyme/status/2131532242207809541 · Bluesky: https://bsky.app/profile/1of1research.bsky.social/post/3n4glnhqios2h

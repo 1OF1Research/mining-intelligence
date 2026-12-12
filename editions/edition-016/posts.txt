@@ -1,0 +1,301 @@
+Crypto Mining Profitability — Edition 16 — Thu Dec 10, 2026
+STAGED for the owner's tap under the goal guide; not posted. Character counts checked by script; paid footer appended at build time, split between paragraphs, links whole. Images not yet made; live-feed duplicate check required before any send.
+
+=== X THREAD (@xmoneyme) ===
+
+--- X post 1/22 (211 chars)
+Crypto Mining Profitability — Edition 16
+
+Thursday, Dec 10, 2026
+
+$BTC gave back yesterday's rise: about $47,514, down 6.1% (Finnhub, 15:51 UTC). The difficulty cut deepened. Here is what that is worth to a rig.
+
+--- X post 2/22 (186 chars)
+Global conditions
+
+$BTC about $47,514. Difficulty 145.09T.
+
+Hashprice about $20.75 per PH per day, difficulty-implied.
+
+The December cut now tracks -6.7% to -6.95%, landing about Dec 12.
+
+--- X post 3/22 (190 chars)
+Grading yesterday
+
+Our hashprice range needed $BTC near $50,000. It fell instead, so that call changed.
+
+The cut deepened past our range too.
+
+The board order holds, among verified machines.
+
+--- X post 4/22 (180 chars)
+Today's winner: $ZEC
+
+A Z15 Pro grosses $25.70 a day.
+
+After pool fees and 10-cent power: $18.40.
+
+After the machine's cost: $9.54 a day.
+
+$ZEC price fell. The network shrank more.
+
+--- X post 5/22 (187 chars)
+The full board, at $0.10/kWh
+
+1) Z15 Pro, $ZEC: $9.54 a day after all costs.
+
+2) RTX 4090 on $PRL, owned: $3.37 before the card's cost, -$0.33 after it.
+
+Nothing else verified pays today.
+
+--- X post 6/22 (175 chars)
+$BTC machines, honestly
+
+An S21 XP grosses $5.60 a day. Power at 10 cents costs $8.57.
+
+It loses $3.14 a day, wider than yesterday's $2.83.
+
+Break-even power: about 6.3 cents.
+
+--- X post 7/22 (188 chars)
+What a $BTC machine needs
+
+At 10-cent power, an S21 XP covers power near $74,900 $BTC.
+
+Power plus machine cost: about $103,100.
+
+A -6.8% cut would ease those to about $69,800 and $96,100.
+
+--- X post 8/22 (183 chars)
+The $ZEC cushion
+
+A Z15 Pro at 10-cent power covers power down to about $200 $ZEC.
+
+Power plus machine cost, down to about $472.
+
+$ZEC reads $764. Watch network size as well as price.
+
+--- X post 9/22 (167 chars)
+Power is the board
+
+A Z15 Pro's day, by power price:
+
+2c $23.63 · 5c $21.67 · 8c $19.71
+10c $18.40 · 15c $15.13 · 20c $11.86
+
+Same machine. The bill writes the result.
+
+--- X post 10/22 (186 chars)
+A listing to leave alone
+
+Listings still show an Antminer X9 for $XMR with figures that would lead this board.
+
+Bitmain cancelled it in May 2026, before any unit shipped.
+
+Off the board.
+
+--- X post 11/22 (199 chars)
+Why rigs run under water
+
+Hardware already bought, cheap or spare power, heat a room can use, hosting terms.
+
+Price hope joins that list as speculation, labelled speculation — never a derived figure.
+
+--- X post 12/22 (194 chars)
+Renting the card instead
+
+An RTX 4090 lists near $0.45 an hour just now, across 66 offers.
+
+Listings are not earnings. Verified hosts still see about $6 a day.
+
+A rented card stands beside $PRL.
+
+--- X post 13/22 (199 chars)
+Today's inefficiency
+
+Calling a difficulty cut a rescue.
+
+A -6.8% cut lifts hashprice to about $22.26 if $BTC holds. At 10-cent power the S21 XP stays under water. Relief is real. It is not a rescue.
+
+--- X post 14/22 (208 chars)
+Wildcard: $HNT
+
+Helium ended coverage rewards in July. A hotspot now earns only for sensor data it truly carries.
+
+Start with a LoRaWAN gateway where devices send data.
+
+Tiny money in most places, often zero.
+
+--- X post 15/22 (237 chars)
+Looking ahead, and the verdict
+
+24 hours: hashprice near $20-$22 while $BTC holds. 7 days: the cut lands about Dec 12.
+
+Mine $ZEC where power is kind. Card owners: $PRL or rent out. Leave $BTC machines alone at 10 cents.
+
+— 1OF1 Research
+
+--- X post 16/22 (12 chars)
+Going deeper
+
+--- X post 17/22 (178 chars)
+The daily editions stay free, and every figure in them is derived in the open. For readers who want the full working behind the numbers, the series also offers three paid pieces:
+
+--- X post 18/22 (270 chars)
+The Deep Report — the working behind Editions 1–3: what each rig on the board earns at six power prices, how long each machine takes to pay back its price, and a plain call for each rig class — buy, hold, shut off, or an honest no-call where the record is too thin. $25:
+
+--- X post 19/22 (46 chars)
+https://buy.stripe.com/4gMfZg5cJ3xU5VsatU7IY00
+
+--- X post 20/22 (197 chars)
+The Deep Report, weekly — the same full working, kept up as the series goes on, with each new report grading the calls the last one made. $29 a month:
+https://buy.stripe.com/14A8wOgVrb0m97EeKa7IY01
+
+--- X post 21/22 (242 chars)
+The Data Pack — the tables behind Editions 1–3: the rig leaderboard, the power ladder, and the market backdrop for each day, plus the methods page that shows how every figure was worked out. $29:
+https://buy.stripe.com/00w6oG9sZ3xU97E31s7IY04
+
+--- X post 22/22 (144 chars)
+All three are built from the same open records as the free editions, and the series grades its own calls in public, in the editions that follow.
+
+=== BLUESKY THREAD (@1of1research.bsky.social) ===
+
+--- Bluesky post 1/22 (226 chars)
+Crypto Mining Profitability — Edition 16
+
+Thursday, Dec 10, 2026
+
+Yesterday $BTC climbed. Today it handed the climb back, near $47,514, and the coming difficulty cut grew deeper. We measured both for the machines on our board.
+
+--- Bluesky post 2/22 (196 chars)
+The morning in one post
+
+$BTC: about $47,514, down 6.1% on the 15:51 UTC read.
+
+Difficulty: 145.09T. Hashprice: about $20.75 per PH per day.
+
+The December cut tracks -6.7% to -6.95%, about Dec 12.
+
+--- Bluesky post 3/22 (181 chars)
+How yesterday's calls held up
+
+Two changed, plainly: $BTC did not hold near $50,000, and the difficulty cut deepened past our -6.0% to -6.3% range.
+
+The verified board order stands.
+
+--- Bluesky post 4/22 (209 chars)
+Leading the board: $ZEC
+
+A Z15 Pro takes in $25.70 a day at $764 $ZEC.
+
+Pool fees and 10-cent power leave $18.40. The machine's own cost leaves $9.54.
+
+The gain came from a smaller network, not a higher price.
+
+--- Bluesky post 5/22 (190 chars)
+The board in full, at 10-cent power
+
+First, Z15 Pro on $ZEC: $9.54 a day after every cost we count.
+
+Second, an owned RTX 4090 on $PRL: $3.37 before the card's cost, 33 cents under after it.
+
+--- Bluesky post 6/22 (159 chars)
+The $BTC side
+
+An S21 XP earns $5.60 a day and spends $8.57 on 10-cent power.
+
+That is $3.14 a day under water. Its break-even power price sits near 6.3 cents.
+
+--- Bluesky post 7/22 (213 chars)
+The prices that would change it
+
+$BTC near $74,900 covers an S21 XP's 10-cent power bill. Near $103,100 covers power and machine together.
+
+A -6.8% cut, other things held, eases those to about $69,800 and $96,100.
+
+--- Bluesky post 8/22 (189 chars)
+How much room $ZEC has
+
+Power alone is covered down to about $200 $ZEC. Power and machine cost, down to about $472.
+
+With $ZEC at $764, the room is real — and network size now moves it too.
+
+--- Bluesky post 9/22 (169 chars)
+Your power price writes your result
+
+One Z15 Pro, one day:
+
+2c $23.63 · 5c $21.67 · 8c $19.71
+10c $18.40 · 15c $15.13 · 20c $11.86
+
+The coin stays put. The bill decides.
+
+--- Bluesky post 10/22 (184 chars)
+One listing to skip
+
+Current listings show an Antminer X9 for $XMR that would top this board on paper.
+
+It was cancelled in May 2026 before any unit shipped, so it stays off the board.
+
+--- Bluesky post 11/22 (217 chars)
+Why an under-water rig stays on
+
+The machine is already bought. Power may be cheap or spare. The heat may warm a room. Hosting terms may hold it on.
+
+Hoping for a higher price is speculation, and we label it that way.
+
+--- Bluesky post 12/22 (189 chars)
+Renting instead of mining
+
+RTX 4090 listings sit near $0.45 an hour across 66 offers.
+
+A listing is a hope, not income; verified hosts see about $6 a day. When a card rents, it rivals $PRL.
+
+--- Bluesky post 13/22 (174 chars)
+The inefficiency we keep meeting
+
+Treating a difficulty cut as a rescue.
+
+At -6.8%, hashprice rises to about $22.26 if $BTC holds — helpful, and still short at 10-cent power.
+
+--- Bluesky post 14/22 (199 chars)
+Wildcard: $HNT
+
+Helium hotspots stopped earning for coverage in July. Now only real sensor data pays, through a LoRaWAN gateway placed where devices truly talk.
+
+Honest label: tiny money, often zero.
+
+--- Bluesky post 15/22 (205 chars)
+Ahead, and our call
+
+Hashprice near $20-$22 for a day while $BTC holds; the cut lands about Dec 12.
+
+$ZEC where power is kind, $PRL or rental for card owners, no $BTC machines at 10 cents.
+
+— 1OF1 Research
+
+--- Bluesky post 16/22 (12 chars)
+Going deeper
+
+--- Bluesky post 17/22 (178 chars)
+The daily editions stay free, and every figure in them is derived in the open. For readers who want the full working behind the numbers, the series also offers three paid pieces:
+
+--- Bluesky post 18/22 (270 chars)
+The Deep Report — the working behind Editions 1–3: what each rig on the board earns at six power prices, how long each machine takes to pay back its price, and a plain call for each rig class — buy, hold, shut off, or an honest no-call where the record is too thin. $25:
+
+--- Bluesky post 19/22 (46 chars)
+https://buy.stripe.com/4gMfZg5cJ3xU5VsatU7IY00
+
+--- Bluesky post 20/22 (197 chars)
+The Deep Report, weekly — the same full working, kept up as the series goes on, with each new report grading the calls the last one made. $29 a month:
+https://buy.stripe.com/14A8wOgVrb0m97EeKa7IY01
+
+--- Bluesky post 21/22 (242 chars)
+The Data Pack — the tables behind Editions 1–3: the rig leaderboard, the power ladder, and the market backdrop for each day, plus the methods page that shows how every figure was worked out. $29:
+https://buy.stripe.com/00w6oG9sZ3xU97E31s7IY04
+
+--- Bluesky post 22/22 (144 chars)
+All three are built from the same open records as the free editions, and the series grades its own calls in public, in the editions that follow.
+
+Live links: X https://x.com/xmoneyme/status/2131504288014999865
+Bluesky https://bsky.app/profile/1of1research.bsky.social/post/3n4gfv6o74s2a
